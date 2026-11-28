@@ -9,6 +9,13 @@
       "ios": {
         "resourceClass": "default"
       }
+    },
+    "apk": {
+      "distribution": "internal",
+      "autoIncrement": true,
+      "android": {
+        "buildType": "apk"
+      }
     }
   },
   "submit": {
